@@ -1,0 +1,6 @@
+{
+    "model_path": "/data/data/com.termux/files/home/renz/models/qwen-brain.gguf",
+    "threads": 2,
+    "context": 512,
+    "max_tokens": 180
+}
